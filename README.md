@@ -132,3 +132,61 @@ Contributions are welcome.
 ## License
 
 This project is open-source and free to use for learning and personal projects.
+
+Contributions are welcome.
+
+---
+
+## License
+
+This project is open-source and free to use for learning and personal projects.
+
+- @emailjs/browser
+- @next/third-parties
+- axios
+- lottie-react
+- next
+- nodemailer
+- react
+- react-dom
+- react-fast-marquee
+- react-icons
+- react-toastify
+- sharp
+- sass
+- tailwindcss
+
+---
+
+## Contributing
+
+Contributions are welcome.
+
+---
+
+## License
+
+This project is open-source and free to use for learning and personal projects.
+
+>>>>>>> 0b94fa0 (docs: update README with working image links)
+
+- react-fast-marquee
+- react-icons
+- react-toastify
+- sharp
+- sass
+- tailwindcss
+
+---
+
+## Contributing
+
+Contributions are welcome.
+
+---
+
+## License
+
+This project is open-source and free to use for learning and personal projects.
+
+>>>>>>> 0b94fa0 (docs: update README with working image links)

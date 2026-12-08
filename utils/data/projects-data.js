@@ -18,7 +18,16 @@ export const projectsData = [
     demo: "",
   },
   {
-    id: 3,
+  id: 3,
+  name: "SmartRoute Intelligence",
+  description: `A barcode-based intelligent delivery route optimization system that streamlines multi-warehouse logistics by assigning deliveries to agents and optimizing routes using mapping and route-planning technologies.`,
+  tools: ["React.js", "Vite", "Tailwind CSS", "Leaflet", "OpenStreetMap", "Node.js", "PostgreSQL", "Sequelize"],
+  role: "Full Stack Developer",
+  code: "",
+  demo: "",
+},
+  {
+    id: 4,
     name: "Drum Kit Web Application",
     description: `An interactive drum kit that lets users play 7 realistic drum sounds using keyboard keys or mouse/touch clicks.`,
     tools: ["HTML", "CSS", "JavaScript"],
@@ -27,7 +36,7 @@ export const projectsData = [
     demo: "",
   },
   {
-    id: 4,
+    id: 5,
     name: "QR Code Generator",
     description: `Generate QR codes from URLs instantly, preview them in the browser, download them, and keep a history — without using any third-party QR APIs.`,
     tools: ["HTML", "CSS", "JavaScript"],
@@ -36,7 +45,7 @@ export const projectsData = [
     demo: "",
   },
   {
-    id: 5,
+    id: 6,
     name: "SafeFiles Browser Extension",
     description: `Developed a browser extension that scans downloadable files and URLs using the VirusTotal API to identify potential malware before download. Implemented real-time risk analysis and clear safety indicators, enabling users to make informed decisions and reducing exposure to malicious files.`,
     tools: ["HTML", "CSS","JavaScript", "VirusTotal API"],
@@ -45,7 +54,7 @@ export const projectsData = [
     demo: "",
   },
   {
-    id: 6,
+    id: 7,
     name: "Portfolio Website",
     description: `Developed a modern personal portfolio website with smooth animations, beautiful UI, contact form with email functionality, QR code generation support, reCAPTCHA protection, and responsive design.`,
     tools: [
