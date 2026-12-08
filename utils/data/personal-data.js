@@ -15,9 +15,5 @@ export const personalData = {
   tryhackme: "https://tryhackme.com/p/mightydas",
   devUsername: "Mehul_Kumar_Das",
   resume:
-<<<<<<< HEAD
     "https://drive.google.com/file/d/1smCHz5wO89ejZC4_MZSgtpf5emNjYz2Z/view?usp=sharing",
-=======
-    "https://drive.google.com/file/d/1SDuWZvteM016C4kC2Yyxq_LDiyzkLB--/view?usp=sharing",
->>>>>>> 6de7b91199af28cf96d117231c2bd9b0e510dddc
 };
